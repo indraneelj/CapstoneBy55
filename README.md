@@ -50,6 +50,8 @@ To view the calibrated human-driver scenario in SUMO-GUI, open the portable prev
 sumo-gui -c fixtures\ngsim_i80\preview.sumocfg
 ~~~
 
+The published package also passed a [fresh live verification](evidence/package_live_verification.json) and all 59 packaged tests.
+
 ## Recorded reference results
 
 - Calibration scores were **84.54, 85.30 and 84.81 out of 100** at seeds 42–44. The mean was **84.88/100**.
